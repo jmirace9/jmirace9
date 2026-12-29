@@ -45,6 +45,18 @@ Java와 Spring 기반의 백엔드 개발자로 성장하고 있습니다.
 - [JSP/Servlet – ohouse](https://github.com/jmirace9/ohouse)
 - [Spring Legacy – ohouseSpring](https://github.com/jmirace9/ohouseSpring)
 
+### Convenience Store POS — 편의점 POS 데이터베이스
+Oracle 기반 편의점 POS 데이터베이스를 구축한 팀 프로젝트
+
+- **담당:** 환불 처리 및 영수증 출력 PL/SQL 프로시저, PK 생성 함수 구현
+- 중복 환불 검증 후 결제·판매 상세 환불 내역 등록
+- 환불 수량만큼 재고를 복구하고 재고 입고 이력 기록
+- 구매·환불 상태에 따른 영수증 내역을 DBMS_OUTPUT으로 출력
+- PK 생성을 위한 함수 4종 구현
+
+**Repositories**
+- [ConvenienceStore-POS-DB](https://github.com/jmirace9/ConvenienceStore-POS-DB)
+
 ## Contact
 
 - GitHub: [@jmirace9](https://github.com/jmirace9)
